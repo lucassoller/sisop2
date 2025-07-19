@@ -1,0 +1,11 @@
+Tutorial:
+
+Execute esse tutorial no prompt de comando ou outro terminal.
+
+Para executar o servidor basta digitar o comando ./servidor e a porta em que o servidor estará ouvindo. Ex: ./servidor 4000
+
+Para executar o cliente basta digitar o comando ./cliente e a porta em que o cliente estará ouvindo. 
+É necessário que a porta escolhida seja a mesma do servidor. Ex: ./cliente 4000
+Após feito a conexão deve-se inserir um número por vez que deseja realizar a soma e enviar.
+
+No servidor e no cliente que realizou a última requisição apararecerá a soma atual e o número da requisição atual. 
